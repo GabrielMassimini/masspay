@@ -46,20 +46,10 @@ export function primeiroNome(nome: string): string {
   return nome.trim().split(/\s+/)[0] ?? nome
 }
 
-function paraIso(data: Date): string {
-  const mes = String(data.getMonth() + 1).padStart(2, '0')
-  const dia = String(data.getDate()).padStart(2, '0')
-  return `${data.getFullYear()}-${mes}-${dia}`
-}
-
 // Data de hoje no formato AAAA-MM-DD, para os campos <input type="date">
 export function hojeIso(): string {
-  return paraIso(new Date())
-}
-
-// Data de N dias atrás no formato AAAA-MM-DD
-export function diasAtrasIso(dias: number): string {
-  const data = new Date()
-  data.setDate(data.getDate() - dias)
-  return paraIso(data)
+  const hoje = new Date()
+  const mes = String(hoje.getMonth() + 1).padStart(2, '0')
+  const dia = String(hoje.getDate()).padStart(2, '0')
+  return `${hoje.getFullYear()}-${mes}-${dia}`
 }
