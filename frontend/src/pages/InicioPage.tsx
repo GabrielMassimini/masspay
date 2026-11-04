@@ -15,7 +15,7 @@ import { transacaoService } from '../services/transacaoService'
 import type { Conta } from '../types/Conta'
 import type { Investimento } from '../types/Investimento'
 import type { Transacao } from '../types/Transacao'
-import { diasAtrasIso, formatarMoeda } from '../utils/formatadores'
+import { formatarMoeda } from '../utils/formatadores'
 
 function somar(valores: number[]): number {
   return valores.reduce((total, valor) => total + valor, 0)
@@ -49,12 +49,9 @@ export function InicioPage() {
     return <Carregando texto="Carregando seu resumo..." />
   }
 
-  // Datas AAAA-MM-DD podem ser comparadas como texto
-  const inicioPeriodo = diasAtrasIso(30)
-  const recentes = transacoes.filter((t) => t.dataTransacao >= inicioPeriodo)
   const saldo = somar(contas.map((c) => c.saldoDisponivel))
-  const entradas = somar(recentes.filter((t) => t.tipoTransacao === 'RECEITA').map((t) => t.valor))
-  const saidas = somar(recentes.filter((t) => t.tipoTransacao === 'DESPESA').map((t) => t.valor))
+  const entradas = somar(transacoes.filter((t) => t.tipoTransacao === 'RECEITA').map((t) => t.valor))
+  const saidas = somar(transacoes.filter((t) => t.tipoTransacao === 'DESPESA').map((t) => t.valor))
   const investido = somar(investimentos.filter((i) => i.statusInvestimento === 'ATIVO').map((i) => i.valorAplicado))
 
   return (
@@ -84,8 +81,8 @@ export function InicioPage() {
           rodape={`Somando ${contas.length} ${contas.length === 1 ? 'conta' : 'contas'}`}
           icone={LuWallet}
         />
-        <CartaoResumo titulo="Entradas" valor={formatarMoeda(entradas)} rodape="Últimos 30 dias" icone={LuTrendingUp} cor="verde" />
-        <CartaoResumo titulo="Saídas" valor={formatarMoeda(saidas)} rodape="Últimos 30 dias" icone={LuTrendingDown} cor="vermelho" />
+        <CartaoResumo titulo="Entradas" valor={formatarMoeda(entradas)} rodape="Todas as receitas" icone={LuTrendingUp} cor="verde" />
+        <CartaoResumo titulo="Saídas" valor={formatarMoeda(saidas)} rodape="Todas as despesas" icone={LuTrendingDown} cor="vermelho" />
         <CartaoResumo
           titulo="Investido"
           valor={formatarMoeda(investido)}
