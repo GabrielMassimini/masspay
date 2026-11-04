@@ -117,7 +117,7 @@ Status de sucesso: `200` em consultas e atualizações, `201` ao criar e `204` a
 
 ## Uso de IA
 
-Desenvolvo o MassPay junto com IA. Uso o **Claude Code**, assistente de programação da Anthropic, como parceiro de programação: escrevo o código junto com ele, tiro dúvidas e peço revisão antes de publicar. Vou seguir trabalhando assim nas próximas etapas (banco de dados, backend em Java e APIs).
+Usei o Claude Code para me ajudar a escrever e revisar o código e para tirar dúvidas. As decisões principais do projeto foram minhas.
 
 ## Próximos passos
 
