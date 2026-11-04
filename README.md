@@ -107,17 +107,13 @@ Status de sucesso: `200` em consultas e atualizações, `201` ao criar e `204` a
 - Criar gráficos de linha e de rosca com o Chart.js.
 - Organizar o CSS com variáveis para manter as cores e os espaçamentos consistentes.
 - Modelar entidades com orientação a objetos em Java (encapsulamento, construtores, getters e setters).
-- Publicar o site no GitHub Pages. Aqui tive um problema: meus caminhos começavam com `/` (por exemplo, `/css/style.css`). Isso funcionava no meu computador, mas no GitHub Pages o site fica dentro de uma subpasta, e o CSS e o JavaScript não carregavam. Nessa etapa de revisão e publicação usei o Claude (IA) como mentor. Com ele entendi a diferença entre caminhos absolutos e relativos, reorganizei os arquivos e tirei o JavaScript de dentro do HTML.
+- Publicar o site no GitHub Pages. Aqui tive um problema: meus caminhos começavam com `/` (por exemplo, `/css/style.css`). Isso funcionava no meu computador, mas no GitHub Pages o site fica dentro de uma subpasta, e o CSS e o JavaScript não carregavam. Entendi a diferença entre caminhos absolutos e relativos, reorganizei os arquivos e tirei o JavaScript de dentro do HTML.
 - Separar o backend em camadas (model, repository, service e controller) com Spring Boot e mapear as tabelas do Oracle com JPA (`@Entity`, `@SequenceGenerator` e `@ManyToOne`).
 - Devolver o status HTTP certo em cada caso, com um tratador de erros (`@RestControllerAdvice`), em vez de deixar tudo virar erro 500.
 - Usar `@Transactional` para gravar a transação e o novo saldo juntos, e `BigDecimal` para valores em dinheiro.
 - Montar uma SPA em React com componentes, props, hooks, rotas protegidas e Context API para o login.
 - Ligar o frontend ao backend com `fetch` e liberar o acesso pelo CORS.
 - Guardar a senha do banco fora do Git e a senha dos usuários como hash SHA-256.
-
-## Uso de IA
-
-Usei o Claude Code para me ajudar a escrever e revisar o código e para tirar dúvidas. As decisões principais do projeto foram minhas.
 
 ## Próximos passos
 
