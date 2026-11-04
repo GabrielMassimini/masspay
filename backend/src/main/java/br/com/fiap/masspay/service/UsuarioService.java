@@ -8,6 +8,7 @@ import br.com.fiap.masspay.model.Usuario;
 import br.com.fiap.masspay.repository.ContaRepository;
 import br.com.fiap.masspay.repository.UsuarioRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
@@ -58,7 +59,7 @@ public class UsuarioService {
     }
 
     public List<Usuario> listarTodos() {
-        return usuarioRepository.findAll();
+        return usuarioRepository.findAll(Sort.by("id"));
     }
 
     public Usuario atualizar(Long id, Usuario dados) {
