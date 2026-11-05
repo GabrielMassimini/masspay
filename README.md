@@ -2,7 +2,7 @@
 
 Plataforma de uma fintech fictícia que desenvolvi ao longo do primeiro ano do curso de Análise e Desenvolvimento de Sistemas na FIAP. O projeto evoluiu por etapas: começou como um dashboard em HTML e CSS e terminou como uma aplicação completa, com backend em Java (Spring Boot), banco de dados Oracle e frontend em React.
 
-**Autor:** Gabriel Massimini Junqueira · RM 572596
+**Autor:** Gabriel Massimini Junqueira
 
 ![Página inicial do MassPay em React](docs/app-inicio.jpg)
 
