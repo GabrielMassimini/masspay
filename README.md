@@ -25,7 +25,7 @@ Regras de negócio que a API aplica:
 
 ### O protótipo em HTML e CSS
 
-O dashboard que fiz nas primeiras fases continua na raiz do repositório e publicado no GitHub Pages: https://gabrielmassimini.github.io/Projeto-Fintech-FIAP/. O visual do frontend React foi baseado nele.
+O dashboard que fiz nas primeiras fases continua na raiz do repositório e publicado no GitHub Pages: https://gabrielmassimini.github.io/masspay/. O visual do frontend React foi baseado nele.
 
 ![Protótipo do dashboard em HTML e CSS](docs/dashboard-desktop.jpg)
 
